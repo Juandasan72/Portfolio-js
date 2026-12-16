@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juan David Henao | Desarrollador de Software</title>
+  <!-- Bootstrap primero: output.css va después para que el preflight y nuestras reglas le ganen al reboot -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/output.css">
+</head>
+<body>
+
+  <header class="py-3 tw-border-b tw-border-borde">
+    <div class="contenedor tw-flex tw-flex-col tw-items-center tw-gap-3 md:tw-flex-row md:tw-justify-between">
+      <a href="#inicio" class="tw-text-[20px] tw-font-bold"><span class="tw-text-secundario">&lt;/&gt;</span> Juan David |<span class="tw-text-principal"> Web Developer</span></a>
+      <nav>
+        <ul class="menu tw-flex tw-flex-wrap tw-justify-center tw-gap-2">
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#estudios">Estudios</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#proyecto">Proyecto</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="tw-py-12 md:tw-py-20">
+      <div class="contenedor tw-flex tw-flex-col tw-gap-10 md:tw-flex-row md:tw-items-center">
+        <div class="md:tw-flex-1">
+          <p class="fw-bold tw-text-acento">Hola, soy</p>
+          <h1 class="tw-text-[36px] tw-font-bold tw-leading-[1.2] md:tw-text-[52px]">Juan David <span class="d-block tw-text-principal">Henao Jaramillo</span></h1>
+          <p class="tw-my-3 tw-text-[18px] tw-font-bold">Desarrollador de Software en formación</p>
+          <p class="tw-text-texto-suave">Me apasiona construir soluciones que realmente hagan la diferencia. Sigo aprendiendo cada día.</p>
+          <div class="tw-mt-6 tw-flex tw-flex-wrap tw-gap-3">
+            <a href="https://wa.me/573174926526" target="_blank" class="boton boton-principal">Contáctame</a>
+          </div>
+        </div>
+        <img class="w-100 object-fit-cover tw-h-[280px] tw-rounded-[30px] tw-border-[3px] tw-border-superficie tw-shadow-[10px_10px_0_var(--color-secundario-suave)] md:tw-h-[360px] md:tw-flex-1" src="assets/img/imagen_portafolio.png" alt="Juan David trabajando en su computador">
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="tw-bg-fondo-alterno">
+      <div class="contenedor">
+        <p class="etiqueta">Sobre mí</p>
+        <h2 class="titulo-divisiones">Un poco sobre mí</h2>
+        <p class="tw-text-texto-suave">Soy una persona alegre y sociable, con muchas ganas de aprender. Me gusta el fútbol, la programación y el ejercicio.</p>
+        <ul class="tw-mt-6 tw-grid tw-gap-4 md:tw-grid-cols-3">
+          <li class="cualidad">
+            <h3>Responsable</h3>
+            <p>Me gusta tomar en serio lo que hago y dar lo mejor de mí. Cuando asumo un compromiso, procuro cumplirlo con dedicación, aprender de mis errores y mejorar constantemente.</p>
+          </li>
+          <li class="cualidad">
+            <h3>Solidario</h3>
+            <p>Me nace ayudar a las personas cuando puedo, compartir lo que sé y estar presente cuando alguien me necesita. Creo que todos podemos aportar algo y que juntos siempre podemos llegar más lejos.</p>
+          </li>
+          <li class="cualidad">
+            <h3>Con ganas de crecer</h3>
+            <p>Tengo muchas ganas de llegar lejos y sé que para lograrlo debo esforzarme y salir de mi zona de confort. Me gusta aprender cosas nuevas, ponerme retos y demostrarme que soy capaz de alcanzar lo que me propongo.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="estudios" class="tw-py-14">
+      <div class="contenedor">
+        <p class="etiqueta">Estudios</p>
+        <h2 class="titulo-divisiones">Mi formación</h2>
+        <ul class="tw-mt-6 tw-grid tw-gap-4 md:tw-grid-cols-2">
+          <li class="estudio">
+            <span class="estado estado-en-curso">En curso</span>
+            <h3>Desarrollador de Software</h3>
+            <p class="estudio-lugar">RIWI</p>
+            <p class="estudio-fecha">2026 - Actualidad</p>
+          </li>
+          <li class="estudio">
+            <span class="estado estado-terminado">Terminado</span>
+            <h3>Formacion Ingles A1 - B1</h3>
+            <p class="estudio-lugar">Blendex</p>
+            <p class="estudio-fecha">2025 - 2026</p>
+          </li>
+          <li class="estudio">
+            <span class="estado estado-terminado">Terminado</span>
+            <h3>Media Tecnica Desarrollo de Software</h3>
+            <p class="estudio-lugar">Sena</p>
+            <p class="estudio-fecha">2023 - 2024</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="habilidades">
+      <div class="contenedor">
+        <p class="etiqueta">Habilidades</p>
+        <h2 class="titulo-divisiones">Tecnologías que uso</h2>
+        <ul class="tw-mt-6 tw-flex tw-flex-wrap tw-gap-3">
+          <li class="habilidad">HTML</li>
+          <li class="habilidad">CSS</li>
+          <li class="habilidad">GitHub</li>
+          <li class="habilidad">VS Code</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="proyecto">
+      <div class="contenedor">
+        <p class="etiqueta">Proyecto destacado</p>
+        <h2 class="titulo-divisiones">Rueda Libre</h2>
+        <article class="tw-mt-6 tw-grid tw-gap-6 md:tw-grid-cols-2 md:tw-items-center">
+          <img class="tw-w-full tw-rounded-[20px] tw-border tw-border-borde tw-shadow-[0_10px_30px_rgba(59,130,246,0.3)]" src="assets/img/Rueda libre.png" alt="Captura de la página Rueda Libre">
+          <div>
+            <p class="tw-text-texto-suave">Página web de alquiler de bicicletas en Medellín. Navegación entre páginas, diseño responsivo y estructura semántica.</p>
+            <ul class="tecnologias tw-mt-4 tw-flex tw-flex-wrap tw-gap-2">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Flexbox y Grid</li>
+            </ul>
+            <div class="tw-mt-6 tw-flex tw-flex-wrap tw-gap-3">
+              <a href="https://juandasan1432-commits.github.io/Rueda-libre/" class="boton boton-principal" target="_blank" rel="noopener">Ver proyecto</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="contenedor">
+        <p class="etiqueta">Contacto</p>
+        <h2 class="titulo-divisiones">Hablemos</h2>
+        <p class="tw-text-texto-suave">Si tienes alguna oportunidad o proyecto, escríbeme.</p>
+        <ul class="tw-my-6 tw-flex tw-flex-wrap tw-gap-3 md:tw-mb-8">
+          <li><a href="mailto:juan.henao@example.com" target="_blank" class="boton tw-border-2 tw-border-principal tw-bg-principal hover:tw-underline">Correo Electrónico</a></li>
+          <li><a href="https://github.com/juanhenao" target="_blank" class="boton tw-border-2 tw-border-principal tw-bg-principal hover:tw-underline">GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="text-center tw-py-8 tw-border-t tw-border-borde tw-text-[14px] tw-text-texto-suave">
+    <div class="contenedor">
+      <p>&copy; 2026 Juan David Henao Jaramillo</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,172 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ========== BASE ========== */
+/* El reset (*, img, a, ul) ya lo hace el preflight de Tailwind */
+@layer base {
+  :root {
+    --color-fondo: #0b1120;
+    --color-fondo-alterno: #0f172a;
+    --color-superficie: #131c33;
+    --color-borde: #1f2a44;
+    --color-texto: #e2e8f0;
+    --color-texto-suave: #94a3b8;
+
+    --color-principal: #3b82f6;
+    --color-principal-suave: rgba(59, 130, 246, 0.15);
+    --color-secundario: #8b5cf6;
+    --color-secundario-suave: rgba(139, 92, 246, 0.35);
+    --color-acento: #22d3ee;
+    --color-acento-suave: rgba(34, 211, 238, 0.12);
+  }
+
+  body {
+    font-family: system-ui, Arial, sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+  }
+
+  /* Bootstrap le pone line-height: 1.2 a todos los títulos y el preflight no lo quita */
+  h1, h2, h3, h4, h5, h6 {
+    line-height: inherit;
+  }
+}
+
+/* ========== COMPONENTES QUE SE REPITEN ========== */
+/* Layout y elementos de un solo uso van con clases de Tailwind en el HTML */
+@layer components {
+  .contenedor {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* ---------- Botones ---------- */
+  .boton {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 50px;
+    font-weight: bold;
+  }
+
+  .boton-principal {
+    background-color: var(--color-principal);
+    color: #ffffff;
+  }
+
+  .boton-principal:hover {
+    background-color: var(--color-secundario);
+  }
+
+  /* ---------- Menú ---------- */
+  .menu a {
+    display: block;
+    padding: 6px 14px;
+    border: 1px solid var(--color-borde);
+    border-radius: 50px;
+    font-size: 14px;
+    color: var(--color-texto-suave);
+  }
+
+  .menu a:hover {
+    background-color: var(--color-principal-suave);
+    border-color: var(--color-principal);
+    color: var(--color-texto);
+  }
+
+  /* ---------- Títulos de sección ---------- */
+  .etiqueta {
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--color-secundario);
+    margin-top: 1.5rem;
+  }
+
+  .titulo-divisiones {
+    font-size: 28px;
+    font-weight: bold; /* el preflight le quita el bold por defecto a los h2 */
+    margin: 4px 0 16px;
+  }
+
+  /* ---------- Tarjetas (cualidades y estudios) ---------- */
+  .cualidad,
+  .estudio {
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-borde);
+    border-radius: 16px;
+    padding: 20px;
+  }
+
+  .cualidad:hover,
+  .estudio:hover {
+    border-color: var(--color-principal);
+  }
+
+  .cualidad h3,
+  .estudio h3 {
+    font-size: 17px;
+    font-weight: bold; /* el preflight le quita el bold por defecto a los h3 */
+    margin-bottom: 4px;
+  }
+
+  .cualidad p {
+    font-size: 14px;
+    color: var(--color-texto-suave);
+  }
+
+  .estado {
+    display: inline-block;
+    padding: 3px 12px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 12px;
+  }
+
+  .estado-en-curso {
+    background-color: var(--color-acento-suave);
+    color: var(--color-acento);
+  }
+
+  .estado-terminado {
+    border: 1px solid var(--color-borde);
+    color: var(--color-texto-suave);
+  }
+
+  .estudio-lugar {
+    font-size: 14px;
+    color: var(--color-texto-suave);
+  }
+
+  .estudio-fecha {
+    font-size: 13px;
+    color: var(--color-texto-suave);
+    margin-top: 4px;
+  }
+
+  /* ---------- Pastillas (habilidades y tecnologías) ---------- */
+  .habilidad {
+    padding: 8px 16px;
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-borde);
+    border-radius: 50px;
+    font-size: 14px;
+  }
+
+  .habilidad:hover {
+    border-color: var(--color-principal);
+    color: var(--color-principal);
+  }
+
+  .tecnologias li {
+    padding: 3px 12px;
+    border-radius: 50px;
+    font-size: 13px;
+    background-color: var(--color-acento-suave);
+    color: var(--color-acento);
+  }
+}
