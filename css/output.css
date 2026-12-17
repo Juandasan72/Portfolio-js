@@ -748,8 +748,8 @@ h1, h2, h3, h4, h5, h6 {
   display: grid;
 }
 
-.tw-h-\[280px\] {
-  height: 280px;
+.tw-h-\[17\.5rem\] {
+  height: 17.5rem;
 }
 
 .tw-w-full {
@@ -792,12 +792,12 @@ h1, h2, h3, h4, h5, h6 {
   gap: 1.5rem;
 }
 
-.tw-rounded-\[20px\] {
-  border-radius: 20px;
+.tw-rounded-\[1\.25rem\] {
+  border-radius: 1.25rem;
 }
 
-.tw-rounded-\[30px\] {
-  border-radius: 30px;
+.tw-rounded-\[1\.875rem\] {
+  border-radius: 1.875rem;
 }
 
 .tw-border {
@@ -808,8 +808,8 @@ h1, h2, h3, h4, h5, h6 {
   border-width: 2px;
 }
 
-.tw-border-\[3px\] {
-  border-width: 3px;
+.tw-border-\[0\.1875rem\] {
+  border-width: 0.1875rem;
 }
 
 .tw-border-b {
@@ -855,20 +855,20 @@ h1, h2, h3, h4, h5, h6 {
   padding-bottom: 2rem;
 }
 
-.tw-text-\[14px\] {
-  font-size: 14px;
+.tw-text-\[0\.875rem\] {
+  font-size: 0.875rem;
 }
 
-.tw-text-\[18px\] {
-  font-size: 18px;
+.tw-text-\[1\.125rem\] {
+  font-size: 1.125rem;
 }
 
-.tw-text-\[20px\] {
-  font-size: 20px;
+.tw-text-\[1\.25rem\] {
+  font-size: 1.25rem;
 }
 
-.tw-text-\[36px\] {
-  font-size: 36px;
+.tw-text-\[2\.25rem\] {
+  font-size: 2.25rem;
 }
 
 .tw-font-bold {
@@ -895,15 +895,15 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--color-texto-suave);
 }
 
-.tw-shadow-\[0_10px_30px_rgba\(59\,130\,246\,0\.3\)\] {
-  --tw-shadow: 0 10px 30px rgba(59,130,246,0.3);
-  --tw-shadow-colored: 0 10px 30px var(--tw-shadow-color);
+.tw-shadow-\[0\.625rem_0\.625rem_0_var\(--color-secundario-suave\)\] {
+  --tw-shadow: 0.625rem 0.625rem 0 var(--color-secundario-suave);
+  --tw-shadow-colored: 0.625rem 0.625rem 0 var(--tw-shadow-color);
   box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
 
-.tw-shadow-\[10px_10px_0_var\(--color-secundario-suave\)\] {
-  --tw-shadow: 10px 10px 0 var(--color-secundario-suave);
-  --tw-shadow-colored: 10px 10px 0 var(--tw-shadow-color);
+.tw-shadow-\[0_0\.625rem_1\.875rem_rgba\(59\,130\,246\,0\.3\)\] {
+  --tw-shadow: 0 0.625rem 1.875rem rgba(59,130,246,0.3);
+  --tw-shadow-colored: 0 0.625rem 1.875rem var(--tw-shadow-color);
   box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
 
@@ -924,8 +924,8 @@ h1, h2, h3, h4, h5, h6 {
     margin-bottom: 2rem;
   }
 
-  .md\:tw-h-\[360px\] {
-    height: 360px;
+  .md\:tw-h-\[22\.5rem\] {
+    height: 22.5rem;
   }
 
   .md\:tw-flex-1 {
@@ -957,7 +957,7 @@ h1, h2, h3, h4, h5, h6 {
     padding-bottom: 5rem;
   }
 
-  .md\:tw-text-\[52px\] {
-    font-size: 52px;
+  .md\:tw-text-\[3\.25rem\] {
+    font-size: 3.25rem;
   }
 }
